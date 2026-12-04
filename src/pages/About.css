@@ -1,0 +1,301 @@
+.about-page {
+  background-color: var(--color-off-white);
+  color: var(--color-black);
+}
+
+/* Dark Hero */
+.about-hero {
+  position: relative;
+  min-height: 64vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 72px 0 72px;
+  background-color: var(--color-black);
+  color: var(--color-white);
+  overflow: hidden;
+}
+
+.about-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.45;
+}
+
+.about-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(16, 16, 16, 0.58) 0%,
+    rgba(16, 16, 16, 0.48) 45%,
+    rgba(16, 16, 16, 0.92) 100%
+  );
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+}
+
+.about-title {
+  color: var(--color-white);
+  margin-bottom: 20px;
+}
+
+.about-subtitle {
+  max-width: 580px;
+  color: rgba(244, 244, 242, 0.82);
+  font-size: 1.08rem;
+  line-height: 1.65;
+  margin-bottom: 32px;
+}
+
+/* Mission Split */
+.about-mission,
+.about-experience {
+  padding: var(--section-py) 0;
+}
+
+.mission-grid,
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 56px;
+  align-items: center;
+}
+
+.mission-text h2,
+.experience-text h2 {
+  margin-bottom: 20px;
+}
+
+.mission-text p,
+.experience-text p {
+  color: var(--color-charcoal);
+  line-height: 1.75;
+  margin-bottom: 18px;
+}
+
+.mission-highlights,
+.experience-points {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+  margin-bottom: 28px;
+}
+
+.mission-highlights li,
+.experience-points li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.96rem;
+  color: var(--color-black);
+  padding: 12px 16px;
+  background-color: var(--color-white);
+  border: 1px solid var(--border-color);
+}
+
+.about-image-frame {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  background-color: var(--color-charcoal);
+}
+
+.about-image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-image-caption,
+.experience-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  background-color: var(--color-white);
+  border: 1px solid var(--border-color);
+  border-top: none;
+  font-size: 0.9rem;
+  color: var(--color-charcoal);
+}
+
+.experience-caption {
+  justify-content: flex-start;
+}
+
+/* Purpose Cards */
+.about-purpose {
+  padding: 0 0 var(--section-py);
+}
+
+.purpose-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--grid-gap);
+}
+
+.purpose-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--border-color);
+  padding: 40px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.purpose-icon {
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--border-color);
+  background-color: var(--color-off-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-black);
+  margin-bottom: 6px;
+}
+
+.purpose-card p {
+  color: var(--color-grey-mid);
+  line-height: 1.7;
+}
+
+/* Values Grid */
+.about-values {
+  padding: var(--section-py) 0;
+  background-color: var(--color-white);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.about-section-heading {
+  max-width: 600px;
+  margin-bottom: 48px;
+}
+
+.about-section-heading p {
+  margin-top: 12px;
+  color: var(--color-grey-mid);
+  font-size: 1.02rem;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.value-card {
+  background-color: var(--color-off-white);
+  border: 1px solid var(--border-color);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.value-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.value-index {
+  color: var(--color-grey-mid);
+  font-size: 0.78rem;
+}
+
+.value-icon {
+  color: var(--color-black);
+}
+
+.value-card p {
+  color: var(--color-grey-mid);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+/* Bottom CTA */
+.about-cta {
+  padding: var(--section-py) 0;
+  background-color: var(--color-black);
+  color: var(--color-white);
+  text-align: center;
+}
+
+.about-cta-content {
+  max-width: 660px;
+}
+
+.about-cta-title {
+  color: var(--color-white);
+  margin-bottom: 16px;
+}
+
+.about-cta-desc {
+  color: rgba(244, 244, 242, 0.78);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  margin-bottom: 32px;
+}
+
+.about-cta-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.about-cta-secondary {
+  color: var(--color-white);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.about-cta-secondary:hover:not(:disabled) {
+  background-color: var(--color-white);
+  border-color: var(--color-white);
+  color: var(--color-black);
+}
+
+@media (max-width: 1080px) {
+  .values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .about-hero {
+    min-height: 52vh;
+    padding: 48px 0 52px;
+  }
+
+  .about-mission,
+  .about-experience,
+  .about-values,
+  .about-cta {
+    padding: var(--section-py-mobile) 0;
+  }
+
+  .about-purpose {
+    padding-bottom: var(--section-py-mobile);
+  }
+
+  .mission-grid,
+  .experience-grid,
+  .purpose-grid,
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}

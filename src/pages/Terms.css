@@ -1,0 +1,130 @@
+.policy-page {
+  min-height: 100vh;
+  background-color: var(--color-off-white);
+  color: var(--color-black);
+}
+
+.policy-container {
+  max-width: 860px;
+}
+
+.policy-header-band {
+  padding: 48px 0 36px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.policy-nav-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.policy-pill {
+  padding: 7px 14px;
+  border: 1px solid var(--border-color);
+  background-color: var(--color-white);
+  font-family: var(--font-tech);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-grey-mid);
+  transition: all var(--transition-fast);
+}
+
+.policy-pill:hover {
+  border-color: var(--color-black);
+  color: var(--color-black);
+}
+
+.policy-pill.is-active {
+  background-color: var(--color-black);
+  border-color: var(--color-black);
+  color: var(--color-white);
+}
+
+.policy-title {
+  margin-bottom: 10px;
+}
+
+.policy-date {
+  color: var(--color-grey-mid);
+  font-size: 0.78rem;
+}
+
+.policy-body-section {
+  padding: 48px 0 var(--section-py);
+}
+
+.policy-content {
+  background-color: var(--color-white);
+  border: 1px solid var(--border-color);
+  padding: 44px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.policy-content section {
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.policy-content section:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.policy-content h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--color-black);
+  margin-bottom: 12px;
+}
+
+.policy-content p {
+  color: var(--color-charcoal);
+  line-height: 1.75;
+  font-size: 0.98rem;
+}
+
+.policy-content ul {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-left: 20px;
+  list-style: disc;
+}
+
+.policy-content li {
+  color: var(--color-charcoal);
+  line-height: 1.65;
+  font-size: 0.96rem;
+}
+
+.policy-inline-link {
+  color: var(--color-black);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+@media (max-width: 720px) {
+  .policy-header-band {
+    padding: 32px 0 28px;
+  }
+
+  .policy-body-section {
+    padding: 32px 0 var(--section-py-mobile);
+  }
+
+  .policy-content {
+    padding: 28px 22px;
+    gap: 24px;
+  }
+
+  .policy-content section {
+    padding-bottom: 22px;
+  }
+}
